@@ -1,0 +1,625 @@
+{
+"FMA72653": {
+"name": "Right superior frontal gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72654": {
+"name": "Left superior frontal gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72655": {
+"name": "Right middle frontal gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72656": {
+"name": "Left middle frontal gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72661": {
+"name": "Right precentral gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "primary motor cortex",
+"color": "#e0b0a6"
+},
+"FMA72662": {
+"name": "Left precentral gyrus",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "primary motor cortex",
+"color": "#e0b0a6"
+},
+"BP51": {
+"name": "Orbital and straight gyri",
+"region": "Brain",
+"group": "Frontal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72665": {
+"name": "Right postcentral gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "primary somatosensory cortex",
+"color": "#d3a08f"
+},
+"FMA72666": {
+"name": "Left postcentral gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "primary somatosensory cortex",
+"color": "#d3a08f"
+},
+"BP50": {
+"name": "Right superior parietal lobule and precuneus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"BP49": {
+"name": "Left superior parietal lobule and precuneus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72667": {
+"name": "Right supramarginal gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72668": {
+"name": "Left supramarginal gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72669": {
+"name": "Right angular gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#e0b0a6"
+},
+"FMA72670": {
+"name": "Left angular gyrus",
+"region": "Brain",
+"group": "Parietal lobe",
+"common": "",
+"color": "#e0b0a6"
+},
+"FMA72800+FMA72804": {
+"name": "Right superior temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72801+FMA72805": {
+"name": "Left superior temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72685": {
+"name": "Right middle temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72686": {
+"name": "Left middle temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#cf9891"
+},
+"FMA72687": {
+"name": "Right inferior temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#e0b0a6"
+},
+"FMA72688": {
+"name": "Left inferior temporal gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#e0b0a6"
+},
+"FMA72689": {
+"name": "Right fusiform gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72690": {
+"name": "Left fusiform gyrus",
+"region": "Brain",
+"group": "Temporal lobe",
+"common": "",
+"color": "#d9a5a0"
+},
+"FMA72975": {
+"name": "Right occipital lobe",
+"region": "Brain",
+"group": "Occipital lobe",
+"common": "visual cortex",
+"color": "#d3a08f"
+},
+"FMA72976": {
+"name": "Left occipital lobe",
+"region": "Brain",
+"group": "Occipital lobe",
+"common": "visual cortex",
+"color": "#d3a08f"
+},
+"FMA72977": {
+"name": "Right insula",
+"region": "Brain",
+"group": "Insula",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72978": {
+"name": "Left insula",
+"region": "Brain",
+"group": "Insula",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72717": {
+"name": "Right cingulate gyrus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72718": {
+"name": "Left cingulate gyrus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72705": {
+"name": "Right parahippocampal gyrus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72706": {
+"name": "Left parahippocampal gyrus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#b98a96"
+},
+"FMA72713": {
+"name": "Right hippocampus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#c98f5f"
+},
+"FMA72714": {
+"name": "Left hippocampus",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#c98f5f"
+},
+"FMA72832": {
+"name": "Right amygdala",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#a86f7c"
+},
+"FMA72833": {
+"name": "Left amygdala",
+"region": "Brain",
+"group": "Limbic structures",
+"common": "",
+"color": "#a86f7c"
+},
+"FMA61822": {
+"name": "Cerebral white matter",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#e3dccb"
+},
+"FMA86464": {
+"name": "Corpus callosum",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#e3dccb"
+},
+"FMA258714": {
+"name": "Right thalamus",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#a87f8d"
+},
+"FMA258716": {
+"name": "Left thalamus",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#a87f8d"
+},
+"FMA72826": {
+"name": "Right caudate nucleus",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#9c7b86"
+},
+"FMA72827": {
+"name": "Left caudate nucleus",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#9c7b86"
+},
+"FMA72828": {
+"name": "Right putamen",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#9c7b86"
+},
+"FMA72829": {
+"name": "Left putamen",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#9c7b86"
+},
+"FMA62008nsn": {
+"name": "Hypothalamus",
+"region": "Brain",
+"group": "Deep structures",
+"common": "",
+"color": "#c98f5f"
+},
+"FMA61993nsn": {
+"name": "Midbrain",
+"region": "Brain",
+"group": "Brainstem",
+"common": "",
+"color": "#cdbfae"
+},
+"FMA67943": {
+"name": "Pons",
+"region": "Brain",
+"group": "Brainstem",
+"common": "",
+"color": "#cdbfae"
+},
+"FMA62004": {
+"name": "Medulla oblongata",
+"region": "Brain",
+"group": "Brainstem",
+"common": "",
+"color": "#cdbfae"
+},
+"FMA67944": {
+"name": "Cerebellum",
+"region": "Brain",
+"group": "Cerebellum",
+"common": "",
+"color": "#b9837b"
+},
+"FMA12513": {
+"name": "Eyeballs",
+"region": "Eyes",
+"group": "",
+"common": "",
+"color": "#e9ece9"
+},
+"FMA7274": {
+"name": "Heart wall",
+"region": "Heart",
+"group": "Heart",
+"common": "heart muscle",
+"color": "#b5483f"
+},
+"FMA7234": {
+"name": "Tricuspid valve",
+"region": "Heart",
+"group": "Heart valves",
+"common": "",
+"color": "#e8cfa5"
+},
+"FMA7246": {
+"name": "Pulmonary valve",
+"region": "Heart",
+"group": "Heart valves",
+"common": "",
+"color": "#e8cfa5"
+},
+"FMA7235": {
+"name": "Mitral valve",
+"region": "Heart",
+"group": "Heart valves",
+"common": "bicuspid valve",
+"color": "#e8cfa5"
+},
+"FMA55099": {
+"name": "Thyroid cartilage",
+"region": "Respiratory system",
+"group": "Larynx",
+"common": "Adam's apple",
+"color": "#a9c2bd"
+},
+"FMA7394": {
+"name": "Trachea",
+"region": "Respiratory system",
+"group": "Airways",
+"common": "windpipe",
+"color": "#a9c2bd"
+},
+"FMA7409": {
+"name": "Bronchi",
+"region": "Respiratory system",
+"group": "Airways",
+"common": "",
+"color": "#a9c2bd"
+},
+"FMA7333": {
+"name": "Right lung, upper lobe",
+"region": "Respiratory system",
+"group": "Lungs",
+"common": "",
+"color": "#d99a94"
+},
+"FMA7383": {
+"name": "Right lung, middle lobe",
+"region": "Respiratory system",
+"group": "Lungs",
+"common": "",
+"color": "#cf8d88"
+},
+"FMA7337": {
+"name": "Right lung, lower lobe",
+"region": "Respiratory system",
+"group": "Lungs",
+"common": "",
+"color": "#c5827f"
+},
+"FMA7370": {
+"name": "Left lung, upper lobe",
+"region": "Respiratory system",
+"group": "Lungs",
+"common": "",
+"color": "#d99a94"
+},
+"FMA7371": {
+"name": "Left lung, lower lobe",
+"region": "Respiratory system",
+"group": "Lungs",
+"common": "",
+"color": "#c5827f"
+},
+"FMA7131": {
+"name": "Esophagus",
+"region": "Digestive system",
+"group": "",
+"common": "food pipe, oesophagus",
+"color": "#c98d78"
+},
+"FMA7148": {
+"name": "Stomach",
+"region": "Digestive system",
+"group": "",
+"common": "",
+"color": "#d08a6e"
+},
+"FMA7206": {
+"name": "Duodenum",
+"region": "Digestive system",
+"group": "Small intestine",
+"common": "",
+"color": "#dba77f"
+},
+"FMA7207": {
+"name": "Jejunum",
+"region": "Digestive system",
+"group": "Small intestine",
+"common": "",
+"color": "#d99f86"
+},
+"FMA7208": {
+"name": "Ileum",
+"region": "Digestive system",
+"group": "Small intestine",
+"common": "",
+"color": "#cf9079"
+},
+"FMA14543nsn": {
+"name": "Colon",
+"region": "Digestive system",
+"group": "Large intestine",
+"common": "large bowel",
+"color": "#b87862"
+},
+"FMA14542": {
+"name": "Appendix",
+"region": "Digestive system",
+"group": "Large intestine",
+"common": "",
+"color": "#d8b46a"
+},
+"FMA14544": {
+"name": "Rectum",
+"region": "Digestive system",
+"group": "Large intestine",
+"common": "",
+"color": "#a86a58"
+},
+"FMA7197": {
+"name": "Liver",
+"region": "Digestive system",
+"group": "Accessory organs",
+"common": "",
+"color": "#8a4436"
+},
+"FMA7202": {
+"name": "Gallbladder",
+"region": "Digestive system",
+"group": "Accessory organs",
+"common": "",
+"color": "#6f9154"
+},
+"FMA7198nsn": {
+"name": "Pancreas",
+"region": "Digestive system",
+"group": "Accessory organs",
+"common": "",
+"color": "#d9b271"
+},
+"FMA7204": {
+"name": "Right kidney",
+"region": "Urinary system",
+"group": "",
+"common": "",
+"color": "#96463f"
+},
+"FMA7205": {
+"name": "Left kidney",
+"region": "Urinary system",
+"group": "",
+"common": "",
+"color": "#96463f"
+},
+"FMA15571": {
+"name": "Right ureter",
+"region": "Urinary system",
+"group": "",
+"common": "",
+"color": "#d8b46a"
+},
+"FMA15572": {
+"name": "Left ureter",
+"region": "Urinary system",
+"group": "",
+"common": "",
+"color": "#d8b46a"
+},
+"FMA15900": {
+"name": "Urinary bladder",
+"region": "Urinary system",
+"group": "",
+"common": "",
+"color": "#d5b98a"
+},
+"FMA13889": {
+"name": "Pituitary gland",
+"region": "Glands and lymphatic organs",
+"group": "Endocrine glands",
+"common": "hypophysis",
+"color": "#d8a24a"
+},
+"FMA62033": {
+"name": "Pineal gland",
+"region": "Glands and lymphatic organs",
+"group": "Endocrine glands",
+"common": "pineal body",
+"color": "#d8a24a"
+},
+"FMA15629": {
+"name": "Right adrenal gland",
+"region": "Glands and lymphatic organs",
+"group": "Endocrine glands",
+"common": "suprarenal gland",
+"color": "#d8a24a"
+},
+"FMA15630": {
+"name": "Left adrenal gland",
+"region": "Glands and lymphatic organs",
+"group": "Endocrine glands",
+"common": "suprarenal gland",
+"color": "#d8a24a"
+},
+"FMA71194": {
+"name": "Right lobe of thymus",
+"region": "Glands and lymphatic organs",
+"group": "Lymphatic organs",
+"common": "",
+"color": "#cbb193"
+},
+"FMA71195": {
+"name": "Left lobe of thymus",
+"region": "Glands and lymphatic organs",
+"group": "Lymphatic organs",
+"common": "",
+"color": "#cbb193"
+},
+"FMA7196": {
+"name": "Spleen",
+"region": "Glands and lymphatic organs",
+"group": "Lymphatic organs",
+"common": "",
+"color": "#7d3b4c"
+},
+"FMA9600": {
+"name": "Prostate",
+"region": "Reproductive system",
+"group": "",
+"common": "",
+"color": "#c79a80"
+},
+"FMA19387": {
+"name": "Right seminal vesicle",
+"region": "Reproductive system",
+"group": "",
+"common": "",
+"color": "#d2ad8c"
+},
+"FMA19388": {
+"name": "Left seminal vesicle",
+"region": "Reproductive system",
+"group": "",
+"common": "",
+"color": "#d2ad8c"
+},
+"FMA7211": {
+"name": "Right testis",
+"region": "Reproductive system",
+"group": "",
+"common": "testicle",
+"color": "#d9c0a8"
+},
+"FMA7212": {
+"name": "Left testis",
+"region": "Reproductive system",
+"group": "",
+"common": "testicle",
+"color": "#d9c0a8"
+}
+}

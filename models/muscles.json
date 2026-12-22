@@ -1,0 +1,2592 @@
+{
+"FMA46759": {
+"name": "Right frontalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46760": {
+"name": "Left frontalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46761": {
+"name": "Right occipitalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46762": {
+"name": "Left occipitalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46763": {
+"name": "Right temporoparietalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46764": {
+"name": "Left temporoparietalis",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46768": {
+"name": "Aponeurosis of epicranius",
+"region": "Head muscles",
+"group": "Scalp",
+"common": "",
+"color": "#ddd3bd"
+},
+"FMA46782+FMA46785": {
+"name": "Right orbicularis oculi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46783+FMA46786": {
+"name": "Left orbicularis oculi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46841": {
+"name": "Orbicularis oris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46796": {
+"name": "Right corrugator supercilii",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46797": {
+"name": "Left corrugator supercilii",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA55610": {
+"name": "Right procerus",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA55611": {
+"name": "Left procerus",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA55606": {
+"name": "Right nasalis",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA55607": {
+"name": "Left nasalis",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA55608": {
+"name": "Right depressor septi nasi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA55609": {
+"name": "Left depressor septi nasi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46803": {
+"name": "Right levator labii superioris alaeque nasi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46804": {
+"name": "Left levator labii superioris alaeque nasi",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46806": {
+"name": "Right levator labii superioris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA46807": {
+"name": "Left levator labii superioris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA46823": {
+"name": "Right levator anguli oris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46824": {
+"name": "Left levator anguli oris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46812": {
+"name": "Right zygomaticus major",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46813": {
+"name": "Left zygomaticus major",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46814": {
+"name": "Right zygomaticus minor",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46815": {
+"name": "Left zygomaticus minor",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46839": {
+"name": "Right risorius",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA46840": {
+"name": "Left risorius",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA46835": {
+"name": "Right buccinator",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46836": {
+"name": "Left buccinator",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46817": {
+"name": "Right depressor labii inferioris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46818": {
+"name": "Left depressor labii inferioris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46829": {
+"name": "Right depressor anguli oris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46830": {
+"name": "Left depressor anguli oris",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46826": {
+"name": "Right mentalis",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA46827": {
+"name": "Left mentalis",
+"region": "Head muscles",
+"group": "Facial expression",
+"common": "",
+"color": "#c06555"
+},
+"FMA49001+FMA49004": {
+"name": "Right masseter",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#a8453d"
+},
+"FMA49002+FMA49005": {
+"name": "Left masseter",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#a8453d"
+},
+"FMA49007": {
+"name": "Right temporalis",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA49008": {
+"name": "Left temporalis",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA49012": {
+"name": "Right medial pterygoid",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA49013": {
+"name": "Left medial pterygoid",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA49022+FMA49024": {
+"name": "Right lateral pterygoid",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#c06555"
+},
+"FMA49023+FMA49025": {
+"name": "Left lateral pterygoid",
+"region": "Head muscles",
+"group": "Chewing",
+"common": "",
+"color": "#c06555"
+},
+"FMA45739": {
+"name": "Right platysma",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA45740": {
+"name": "Left platysma",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13408": {
+"name": "Right sternocleidomastoid",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "SCM",
+"color": "#b8574b"
+},
+"FMA13409": {
+"name": "Left sternocleidomastoid",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "SCM",
+"color": "#b8574b"
+},
+"FMA13392": {
+"name": "Right scalenus anterior",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13393": {
+"name": "Left scalenus anterior",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13390": {
+"name": "Right scalenus medius",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA13391": {
+"name": "Left scalenus medius",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA13388": {
+"name": "Right scalenus posterior",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13389": {
+"name": "Left scalenus posterior",
+"region": "Neck muscles",
+"group": "Front and side of the neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46304+FMA46306": {
+"name": "Right digastric",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46305+FMA46307": {
+"name": "Left digastric",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#b8574b"
+},
+"FMA45826": {
+"name": "Right stylohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA45827": {
+"name": "Left stylohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46321": {
+"name": "Right mylohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#c06555"
+},
+"FMA46322": {
+"name": "Left mylohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#c06555"
+},
+"FMA46326": {
+"name": "Right geniohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46327": {
+"name": "Left geniohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13346": {
+"name": "Right sternohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#b8574b"
+},
+"FMA13347": {
+"name": "Left sternohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#b8574b"
+},
+"FMA13348": {
+"name": "Right omohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13349": {
+"name": "Left omohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13350": {
+"name": "Right sternothyroid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#c06555"
+},
+"FMA13351": {
+"name": "Left sternothyroid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#c06555"
+},
+"FMA13352": {
+"name": "Right thyrohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13353": {
+"name": "Left thyrohyoid",
+"region": "Neck muscles",
+"group": "Around the hyoid bone",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46283+FMA46285+FMA46287": {
+"name": "Right longus colli",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46284+FMA46286+FMA46288": {
+"name": "Left longus colli",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46309": {
+"name": "Right longus capitis",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46310": {
+"name": "Left longus capitis",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46313": {
+"name": "Right rectus capitis anterior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA46314": {
+"name": "Left rectus capitis anterior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA46317": {
+"name": "Right rectus capitis lateralis",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46318": {
+"name": "Left rectus capitis lateralis",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA32530": {
+"name": "Right rectus capitis posterior major",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#b8574b"
+},
+"FMA32531": {
+"name": "Left rectus capitis posterior major",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#b8574b"
+},
+"FMA32532": {
+"name": "Right rectus capitis posterior minor",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA32533": {
+"name": "Left rectus capitis posterior minor",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA32534": {
+"name": "Right obliquus capitis superior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA32535": {
+"name": "Left obliquus capitis superior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#c06555"
+},
+"FMA32536": {
+"name": "Right obliquus capitis inferior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA32537": {
+"name": "Left obliquus capitis inferior",
+"region": "Neck muscles",
+"group": "Deep neck",
+"common": "",
+"color": "#a8453d"
+},
+"FMA34690+FMA45874+FMA79979": {
+"name": "Right pectoralis major",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "pecs",
+"color": "#b8574b"
+},
+"FMA34691+FMA45875+FMA79980": {
+"name": "Left pectoralis major",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "pecs",
+"color": "#b8574b"
+},
+"FMA13375": {
+"name": "Right pectoralis minor",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13376": {
+"name": "Left pectoralis minor",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA13412": {
+"name": "Right subclavius",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#c06555"
+},
+"FMA13411": {
+"name": "Left subclavius",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#c06555"
+},
+"FMA13398": {
+"name": "Right serratus anterior",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13399": {
+"name": "Left serratus anterior",
+"region": "Chest muscles",
+"group": "Front of the chest",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13295": {
+"name": "Diaphragm",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA9756": {
+"name": "External intercostal",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA9757": {
+"name": "Internal intercostal",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#c06555"
+},
+"FMA9758": {
+"name": "Innermost intercostal",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#a8453d"
+},
+"FMA9761": {
+"name": "Right transversus thoracis",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA9762": {
+"name": "Left transversus thoracis",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA74075": {
+"name": "Right levatores costarum longi",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA74076": {
+"name": "Left levatores costarum longi",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA74077": {
+"name": "Right levatores costarum breves",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#c06555"
+},
+"FMA74078": {
+"name": "Left levatores costarum breves",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#c06555"
+},
+"FMA13403": {
+"name": "Right serratus posterior superior",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13404": {
+"name": "Left serratus posterior superior",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13405": {
+"name": "Right serratus posterior inferior",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA13406": {
+"name": "Left serratus posterior inferior",
+"region": "Chest muscles",
+"group": "Breathing",
+"common": "",
+"color": "#b8574b"
+},
+"FMA13377": {
+"name": "Right rectus abdominis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "abs, six-pack",
+"color": "#9a3d38"
+},
+"FMA13378": {
+"name": "Left rectus abdominis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "abs, six-pack",
+"color": "#9a3d38"
+},
+"FMA13336": {
+"name": "Right external oblique",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#c06555"
+},
+"FMA13337": {
+"name": "Left external oblique",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#c06555"
+},
+"FMA13892": {
+"name": "Right internal oblique",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13893": {
+"name": "Left internal oblique",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22344": {
+"name": "Right transversus abdominis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22345": {
+"name": "Left transversus abdominis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22346": {
+"name": "Right pyramidalis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22347": {
+"name": "Left pyramidalis",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA11336": {
+"name": "Linea alba",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#ddd3bd"
+},
+"FMA22348": {
+"name": "Right quadratus lumborum",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22349": {
+"name": "Left quadratus lumborum",
+"region": "Abdominal muscles",
+"group": "Abdominal wall",
+"common": "",
+"color": "#a8453d"
+},
+"FMA33581+FMA33584+FMA33586": {
+"name": "Right trapezius",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "traps",
+"color": "#b8574b"
+},
+"FMA33583+FMA33585+FMA33587": {
+"name": "Left trapezius",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "traps",
+"color": "#b8574b"
+},
+"FMA13358": {
+"name": "Right latissimus dorsi",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "lats",
+"color": "#9a3d38"
+},
+"FMA13359": {
+"name": "Left latissimus dorsi",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "lats",
+"color": "#9a3d38"
+},
+"FMA13381": {
+"name": "Right rhomboid major",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#c06555"
+},
+"FMA13382": {
+"name": "Left rhomboid major",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#c06555"
+},
+"FMA13383": {
+"name": "Right rhomboid minor",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13384": {
+"name": "Left rhomboid minor",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA32540": {
+"name": "Right levator scapulae",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA32541": {
+"name": "Left levator scapulae",
+"region": "Back muscles",
+"group": "Superficial back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22740": {
+"name": "Right iliocostalis lumborum",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22741": {
+"name": "Left iliocostalis lumborum",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22742": {
+"name": "Right iliocostalis thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#c06555"
+},
+"FMA22743": {
+"name": "Left iliocostalis thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#c06555"
+},
+"FMA22744": {
+"name": "Right iliocostalis cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22745": {
+"name": "Left iliocostalis cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22751": {
+"name": "Right longissimus thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22753": {
+"name": "Left longissimus thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22757": {
+"name": "Right longissimus cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22758": {
+"name": "Left longissimus cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22754": {
+"name": "Right longissimus capitis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#c06555"
+},
+"FMA22756": {
+"name": "Left longissimus capitis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#c06555"
+},
+"FMA22779": {
+"name": "Right spinalis thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22780": {
+"name": "Left spinalis thoracis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22781": {
+"name": "Right spinalis cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22782": {
+"name": "Left spinalis cervicis",
+"region": "Back muscles",
+"group": "Erector spinae",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22728": {
+"name": "Right splenius capitis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22729": {
+"name": "Left splenius capitis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22726": {
+"name": "Right splenius cervicis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA22727": {
+"name": "Left splenius cervicis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA22872": {
+"name": "Right semispinalis thoracis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22873": {
+"name": "Left semispinalis thoracis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22874": {
+"name": "Right semispinalis cervicis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22875": {
+"name": "Left semispinalis cervicis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22876": {
+"name": "Right semispinalis capitis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22877": {
+"name": "Left semispinalis capitis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22878": {
+"name": "Right multifidus",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA22879": {
+"name": "Left multifidus",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA23089": {
+"name": "Right lumbar rotator",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA23090": {
+"name": "Left lumbar rotator",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA23083": {
+"name": "Thoracic rotator",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA81752": {
+"name": "Right cervical rotator",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA81753": {
+"name": "Left cervical rotator",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA71307": {
+"name": "Interspinales lumborum",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA71308": {
+"name": "Interspinales thoracis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA71309": {
+"name": "Interspinales cervicis",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA71442": {
+"name": "Anterior cervical intertransversarii",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA71443": {
+"name": "Posterior cervical intertransversarii",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#c06555"
+},
+"FMA71444": {
+"name": "Lateral lumbar intertransversarius",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#a8453d"
+},
+"FMA76775": {
+"name": "Medial lumbar intertransversarius",
+"region": "Back muscles",
+"group": "Deep back",
+"common": "",
+"color": "#b8574b"
+},
+"FMA45854": {
+"name": "Right pubococcygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA45855": {
+"name": "Left pubococcygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA45856": {
+"name": "Right puborectalis",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#c06555"
+},
+"FMA45857": {
+"name": "Left puborectalis",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#c06555"
+},
+"FMA45858": {
+"name": "Right iliococcygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#a8453d"
+},
+"FMA45859": {
+"name": "Left iliococcygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46443": {
+"name": "Right coccygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46444": {
+"name": "Left coccygeus",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#b8574b"
+},
+"FMA21930": {
+"name": "External anal sphincter",
+"region": "Pelvic floor muscles",
+"group": "Pelvic floor",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA34680+FMA34682+FMA34684": {
+"name": "Right deltoid",
+"region": "Shoulder muscles",
+"group": "Shoulder",
+"common": "delts",
+"color": "#c06555"
+},
+"FMA34681+FMA34683+FMA34685": {
+"name": "Left deltoid",
+"region": "Shoulder muscles",
+"group": "Shoulder",
+"common": "delts",
+"color": "#c06555"
+},
+"FMA32551": {
+"name": "Right teres major",
+"region": "Shoulder muscles",
+"group": "Shoulder",
+"common": "",
+"color": "#a8453d"
+},
+"FMA32552": {
+"name": "Left teres major",
+"region": "Shoulder muscles",
+"group": "Shoulder",
+"common": "",
+"color": "#a8453d"
+},
+"FMA32544": {
+"name": "Right supraspinatus",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#b8574b"
+},
+"FMA32545": {
+"name": "Left supraspinatus",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#b8574b"
+},
+"FMA32547": {
+"name": "Right infraspinatus",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA32548": {
+"name": "Left infraspinatus",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA32553": {
+"name": "Right teres minor",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#c06555"
+},
+"FMA32554": {
+"name": "Left teres minor",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#c06555"
+},
+"FMA13414": {
+"name": "Right subscapularis",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#a8453d"
+},
+"FMA13415": {
+"name": "Left subscapularis",
+"region": "Shoulder muscles",
+"group": "Rotator cuff",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37684+FMA37686": {
+"name": "Right biceps brachii",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "biceps",
+"color": "#b8574b"
+},
+"FMA37685+FMA37687": {
+"name": "Left biceps brachii",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "biceps",
+"color": "#b8574b"
+},
+"FMA37695+FMA37697+FMA37699": {
+"name": "Right triceps brachii",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "triceps",
+"color": "#9a3d38"
+},
+"FMA37696+FMA37698+FMA37700": {
+"name": "Left triceps brachii",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "triceps",
+"color": "#9a3d38"
+},
+"FMA37668": {
+"name": "Right brachialis",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#c06555"
+},
+"FMA37669": {
+"name": "Left brachialis",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#c06555"
+},
+"FMA37665": {
+"name": "Right coracobrachialis",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37666": {
+"name": "Left coracobrachialis",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37705": {
+"name": "Right anconeus",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37706": {
+"name": "Left anconeus",
+"region": "Arm muscles",
+"group": "Upper arm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38560+FMA38562": {
+"name": "Right pronator teres",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38561+FMA38563": {
+"name": "Left pronator teres",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38454": {
+"name": "Right pronator quadratus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38455": {
+"name": "Left pronator quadratus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38460": {
+"name": "Right flexor carpi radialis",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38461": {
+"name": "Left flexor carpi radialis",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38617+FMA38619": {
+"name": "Right flexor carpi ulnaris",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38618+FMA38620": {
+"name": "Left flexor carpi ulnaris",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38463": {
+"name": "Right palmaris longus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38464": {
+"name": "Left palmaris longus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38638+FMA38640": {
+"name": "Right flexor digitorum superficialis",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38639+FMA38641": {
+"name": "Left flexor digitorum superficialis",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38479": {
+"name": "Right flexor digitorum profundus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38480": {
+"name": "Left flexor digitorum profundus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38482": {
+"name": "Right flexor pollicis longus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38484": {
+"name": "Left flexor pollicis longus",
+"region": "Arm muscles",
+"group": "Front of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38486": {
+"name": "Right brachioradialis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38487": {
+"name": "Left brachioradialis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38513": {
+"name": "Right supinator",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38514": {
+"name": "Left supinator",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38495": {
+"name": "Right extensor carpi radialis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38496": {
+"name": "Left extensor carpi radialis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38498": {
+"name": "Right extensor carpi radialis brevis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38499": {
+"name": "Left extensor carpi radialis brevis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"BP45+BP47": {
+"name": "Right extensor carpi ulnaris",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"BP44+BP46": {
+"name": "Left extensor carpi ulnaris",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38501": {
+"name": "Right extensor digitorum",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38502": {
+"name": "Left extensor digitorum",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38504": {
+"name": "Right extensor digiti minimi",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38505": {
+"name": "Left extensor digiti minimi",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38525": {
+"name": "Right extensor indicis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38526": {
+"name": "Left extensor indicis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38522": {
+"name": "Right extensor pollicis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38523": {
+"name": "Left extensor pollicis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38519": {
+"name": "Right extensor pollicis brevis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38520": {
+"name": "Left extensor pollicis brevis",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#c06555"
+},
+"FMA38516": {
+"name": "Right abductor pollicis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38517": {
+"name": "Left abductor pollicis longus",
+"region": "Arm muscles",
+"group": "Back of the forearm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37386": {
+"name": "Right abductor pollicis brevis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37387": {
+"name": "Left abductor pollicis brevis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46110+FMA65198": {
+"name": "Right flexor pollicis brevis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA46111+FMA65199": {
+"name": "Left flexor pollicis brevis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA37390": {
+"name": "Right opponens pollicis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#c06555"
+},
+"FMA37391": {
+"name": "Left opponens pollicis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#c06555"
+},
+"FMA46121+FMA46123": {
+"name": "Right adductor pollicis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46122+FMA46124": {
+"name": "Left adductor pollicis",
+"region": "Hand muscles",
+"group": "Thumb",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37396": {
+"name": "Right abductor digiti minimi (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37397": {
+"name": "Left abductor digiti minimi (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37398": {
+"name": "Right flexor digiti minimi brevis (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA37399": {
+"name": "Left flexor digiti minimi brevis (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA37400": {
+"name": "Right opponens digiti minimi (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#c06555"
+},
+"FMA37401": {
+"name": "Left opponens digiti minimi (hand)",
+"region": "Hand muscles",
+"group": "Little finger",
+"common": "",
+"color": "#c06555"
+},
+"FMA42398": {
+"name": "Right lumbricals (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA42399": {
+"name": "Left lumbricals (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#a8453d"
+},
+"FMA42402": {
+"name": "Right palmar interossei (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA42403": {
+"name": "Left palmar interossei (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#b8574b"
+},
+"FMA42404": {
+"name": "Right dorsal interossei (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA42405": {
+"name": "Left dorsal interossei (hand)",
+"region": "Hand muscles",
+"group": "Palm",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22342": {
+"name": "Right psoas major",
+"region": "Hip muscles",
+"group": "Hip flexors",
+"common": "",
+"color": "#c06555"
+},
+"FMA22343": {
+"name": "Left psoas major",
+"region": "Hip muscles",
+"group": "Hip flexors",
+"common": "",
+"color": "#c06555"
+},
+"FMA22322": {
+"name": "Right iliacus",
+"region": "Hip muscles",
+"group": "Hip flexors",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22323": {
+"name": "Left iliacus",
+"region": "Hip muscles",
+"group": "Hip flexors",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22328": {
+"name": "Right gluteus maximus",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "glutes",
+"color": "#b8574b"
+},
+"FMA22329": {
+"name": "Left gluteus maximus",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "glutes",
+"color": "#b8574b"
+},
+"FMA22330": {
+"name": "Right gluteus medius",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22331": {
+"name": "Left gluteus medius",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22332": {
+"name": "Right gluteus minimus",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "",
+"color": "#c06555"
+},
+"FMA22333": {
+"name": "Left gluteus minimus",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "",
+"color": "#c06555"
+},
+"FMA22425": {
+"name": "Right tensor fasciae latae",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "TFL",
+"color": "#a8453d"
+},
+"FMA22426": {
+"name": "Left tensor fasciae latae",
+"region": "Hip muscles",
+"group": "Buttock",
+"common": "TFL",
+"color": "#a8453d"
+},
+"FMA22340": {
+"name": "Right piriformis",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22341": {
+"name": "Left piriformis",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22324": {
+"name": "Right obturator internus",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22325": {
+"name": "Left obturator internus",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22326": {
+"name": "Right obturator externus",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#c06555"
+},
+"FMA22327": {
+"name": "Left obturator externus",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#c06555"
+},
+"FMA22334": {
+"name": "Right gemellus superior",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22335": {
+"name": "Left gemellus superior",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22336": {
+"name": "Right gemellus inferior",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22337": {
+"name": "Left gemellus inferior",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22338": {
+"name": "Right quadratus femoris",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22339": {
+"name": "Left quadratus femoris",
+"region": "Hip muscles",
+"group": "Deep hip rotators",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38928": {
+"name": "Right rectus femoris",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#c06555"
+},
+"FMA38929": {
+"name": "Left rectus femoris",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#c06555"
+},
+"FMA38930": {
+"name": "Right vastus lateralis",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38931": {
+"name": "Left vastus lateralis",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#a8453d"
+},
+"FMA38932": {
+"name": "Right vastus medialis",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38933": {
+"name": "Left vastus medialis",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#b8574b"
+},
+"FMA38934": {
+"name": "Right vastus intermedius",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA38935": {
+"name": "Left vastus intermedius",
+"region": "Thigh muscles",
+"group": "Quadriceps (quads)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA45888+FMA45891": {
+"name": "Right biceps femoris",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#c06555"
+},
+"FMA45889+FMA45892": {
+"name": "Left biceps femoris",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#c06555"
+},
+"FMA22358": {
+"name": "Right semitendinosus",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22359": {
+"name": "Left semitendinosus",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22448": {
+"name": "Right semimembranosus",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22449": {
+"name": "Left semimembranosus",
+"region": "Thigh muscles",
+"group": "Hamstrings",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22456": {
+"name": "Right adductor longus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22457": {
+"name": "Left adductor longus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22452": {
+"name": "Right adductor brevis",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#c06555"
+},
+"FMA22454": {
+"name": "Left adductor brevis",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#c06555"
+},
+"FMA22459": {
+"name": "Right adductor magnus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22460": {
+"name": "Left adductor magnus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#a8453d"
+},
+"FMA43886": {
+"name": "Right adductor minimus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#b8574b"
+},
+"FMA43887": {
+"name": "Left adductor minimus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#b8574b"
+},
+"FMA43883": {
+"name": "Right gracilis",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA43884": {
+"name": "Left gracilis",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22450": {
+"name": "Right pectineus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#c06555"
+},
+"FMA22451": {
+"name": "Left pectineus",
+"region": "Thigh muscles",
+"group": "Adductors (inner thigh)",
+"common": "",
+"color": "#c06555"
+},
+"FMA22354": {
+"name": "Right sartorius",
+"region": "Thigh muscles",
+"group": "Other",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22355": {
+"name": "Left sartorius",
+"region": "Thigh muscles",
+"group": "Other",
+"common": "",
+"color": "#a8453d"
+},
+"FMA58776": {
+"name": "Right iliotibial tract",
+"region": "Thigh muscles",
+"group": "Other",
+"common": "IT band",
+"color": "#ddd3bd"
+},
+"FMA58777": {
+"name": "Left iliotibial tract",
+"region": "Thigh muscles",
+"group": "Other",
+"common": "IT band",
+"color": "#ddd3bd"
+},
+"FMA45957+FMA45960": {
+"name": "Right gastrocnemius",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA45958+FMA45961": {
+"name": "Left gastrocnemius",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22558": {
+"name": "Right soleus",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#c06555"
+},
+"FMA22559": {
+"name": "Left soleus",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#c06555"
+},
+"FMA22560": {
+"name": "Right plantaris",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22561": {
+"name": "Left plantaris",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "",
+"color": "#a8453d"
+},
+"FMA258847": {
+"name": "Right calcaneal tendon",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "Achilles tendon",
+"color": "#ddd3bd"
+},
+"FMA264844": {
+"name": "Left calcaneal tendon",
+"region": "Lower leg muscles",
+"group": "Calf",
+"common": "Achilles tendon",
+"color": "#ddd3bd"
+},
+"FMA22544": {
+"name": "Right tibialis anterior",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22545": {
+"name": "Left tibialis anterior",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA22548": {
+"name": "Right extensor digitorum longus",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#c06555"
+},
+"FMA22549": {
+"name": "Left extensor digitorum longus",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#c06555"
+},
+"FMA22546": {
+"name": "Right extensor hallucis longus",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22547": {
+"name": "Left extensor hallucis longus",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22550": {
+"name": "Right fibularis tertius",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22551": {
+"name": "Left fibularis tertius",
+"region": "Lower leg muscles",
+"group": "Front of the leg",
+"common": "",
+"color": "#b8574b"
+},
+"FMA22552": {
+"name": "Right fibularis longus",
+"region": "Lower leg muscles",
+"group": "Side of the leg",
+"common": "peroneus longus",
+"color": "#9a3d38"
+},
+"FMA22553": {
+"name": "Left fibularis longus",
+"region": "Lower leg muscles",
+"group": "Side of the leg",
+"common": "peroneus longus",
+"color": "#9a3d38"
+},
+"FMA22554": {
+"name": "Right fibularis brevis",
+"region": "Lower leg muscles",
+"group": "Side of the leg",
+"common": "peroneus brevis",
+"color": "#c06555"
+},
+"FMA22555": {
+"name": "Left fibularis brevis",
+"region": "Lower leg muscles",
+"group": "Side of the leg",
+"common": "peroneus brevis",
+"color": "#c06555"
+},
+"FMA22591": {
+"name": "Right popliteus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#a8453d"
+},
+"FMA22592": {
+"name": "Left popliteus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#a8453d"
+},
+"FMA65018": {
+"name": "Right tibialis posterior",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#b8574b"
+},
+"FMA65019": {
+"name": "Left tibialis posterior",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#b8574b"
+},
+"FMA65016": {
+"name": "Right flexor digitorum longus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA65017": {
+"name": "Left flexor digitorum longus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA65014": {
+"name": "Right flexor hallucis longus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#c06555"
+},
+"FMA65015": {
+"name": "Left flexor hallucis longus",
+"region": "Lower leg muscles",
+"group": "Deep calf",
+"common": "",
+"color": "#c06555"
+},
+"FMA51142": {
+"name": "Right extensor digitorum brevis",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA51143": {
+"name": "Left extensor digitorum brevis",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA51144": {
+"name": "Right extensor hallucis brevis",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA51145": {
+"name": "Left extensor hallucis brevis",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA74140": {
+"name": "Right dorsal interossei (foot)",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA74141": {
+"name": "Left dorsal interossei (foot)",
+"region": "Foot muscles",
+"group": "Top of the foot",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA37459": {
+"name": "Right abductor hallucis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA37460": {
+"name": "Left abductor hallucis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA37461": {
+"name": "Right flexor digitorum brevis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37462": {
+"name": "Left flexor digitorum brevis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37463": {
+"name": "Right abductor digiti minimi (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37464": {
+"name": "Left abductor digiti minimi (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37465": {
+"name": "Right flexor accessorius",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "quadratus plantae",
+"color": "#9a3d38"
+},
+"FMA37466": {
+"name": "Left flexor accessorius",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "quadratus plantae",
+"color": "#9a3d38"
+},
+"FMA37483+FMA37485+FMA37717+FMA37719": {
+"name": "Right lumbricals (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA37484+FMA37486+FMA37718+FMA37720": {
+"name": "Left lumbricals (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA45971+FMA45973": {
+"name": "Right flexor hallucis brevis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA45972+FMA45974": {
+"name": "Left flexor hallucis brevis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA46018+FMA46020": {
+"name": "Right adductor hallucis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA46019+FMA46021": {
+"name": "Left adductor hallucis",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#b8574b"
+},
+"FMA37471": {
+"name": "Right flexor digiti minimi brevis (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA37472": {
+"name": "Left flexor digiti minimi brevis (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#9a3d38"
+},
+"FMA86034": {
+"name": "Right opponens digiti minimi (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA86035": {
+"name": "Left opponens digiti minimi (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#c06555"
+},
+"FMA37741+FMA37743+FMA37745": {
+"name": "Right plantar interossei (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+},
+"FMA37742+FMA37744+FMA37746": {
+"name": "Left plantar interossei (foot)",
+"region": "Foot muscles",
+"group": "Sole of the foot",
+"common": "",
+"color": "#a8453d"
+}
+}

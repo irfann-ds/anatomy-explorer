@@ -1,0 +1,2991 @@
+{
+"FMA3736+FMA3768+FMA3784": {
+"name": "Aorta",
+"region": "Heart and lung vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FMA66326": {
+"name": "Pulmonary arteries",
+"region": "Heart and lung vessels",
+"group": "Arteries",
+"common": "carry low-oxygen blood, so shown in blue",
+"color": "#4a76bd"
+},
+"FMA3802+FMA3818+FMA76994+FMA3840nsn+FMA71669": {
+"name": "Right coronary artery",
+"region": "Heart and lung vessels",
+"group": "Arteries",
+"common": "RCA",
+"color": "#d6362c"
+},
+"FMA4685+FMA3862nsn+FMA3895+FMA71670": {
+"name": "Left coronary artery",
+"region": "Heart and lung vessels",
+"group": "Arteries",
+"common": "LCA",
+"color": "#d6362c"
+},
+"FMA66643": {
+"name": "Pulmonary veins",
+"region": "Heart and lung vessels",
+"group": "Veins",
+"common": "carry oxygen-rich blood, so shown in red",
+"color": "#d6362c"
+},
+"FMA4720": {
+"name": "Superior vena cava",
+"region": "Heart and lung vessels",
+"group": "Veins",
+"common": "SVC",
+"color": "#4a76bd"
+},
+"FMA10951": {
+"name": "Inferior vena cava",
+"region": "Heart and lung vessels",
+"group": "Veins",
+"common": "IVC",
+"color": "#4a76bd"
+},
+"FMA4706+FMA4707+FMA4713+FMA71567+FMA76751": {
+"name": "Cardiac veins",
+"region": "Heart and lung vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1654": {
+"name": "Right anterior cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1654M": {
+"name": "Left anterior cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1658+FJ1674+FJ1829": {
+"name": "Right anterior choroidal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1658M+FJ1674M+FJ1753": {
+"name": "Left anterior choroidal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1655": {
+"name": "Anterior communicating artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1656+FJ1656M": {
+"name": "Anterior inferior cerebellar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1667": {
+"name": "Right anterior parietal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1667M": {
+"name": "Left anterior parietal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1657": {
+"name": "Right anterior spinal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1657M": {
+"name": "Left anterior spinal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1659": {
+"name": "Right anterior temporal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1659M": {
+"name": "Left anterior temporal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1664+FJ1664M+FJ1665+FJ1665M": {
+"name": "Artery of central sulcus",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1666": {
+"name": "Right artery of postcentral sulcus",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1666M": {
+"name": "Left artery of postcentral sulcus",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1668+FJ1669+FJ1670": {
+"name": "Right artery of precentral sulcus",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1668M+FJ1669M+FJ1670M": {
+"name": "Left artery of precentral sulcus",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1672+FJ1844": {
+"name": "Basilar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1676+FJ1681+FJ1696+FJ1697+FJ1698+FJ1722": {
+"name": "Right callosomarginal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1676M+FJ1681M+FJ1696M+FJ1697M+FJ1698M+FJ1722M": {
+"name": "Left callosomarginal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3564": {
+"name": "Right common carotid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3483": {
+"name": "Left common carotid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2276": {
+"name": "Right costocervical trunk",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2224": {
+"name": "Left costocervical trunk",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2278": {
+"name": "Right deep cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2226": {
+"name": "Left deep cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2209": {
+"name": "Right inferior thyroid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2210": {
+"name": "Left inferior thyroid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1682": {
+"name": "Right internal carotid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1682M": {
+"name": "Left internal carotid artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1685+FJ1686": {
+"name": "Right lateral frontobasal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1685M+FJ1686M": {
+"name": "Left lateral frontobasal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1661+FJ1680+FJ1687+FJ1719": {
+"name": "Right lateral occipital artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1661M+FJ1680M+FJ1687M+FJ1719M": {
+"name": "Left lateral occipital artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1690": {
+"name": "Right medial frontobasal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1690M": {
+"name": "Left medial frontobasal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1691": {
+"name": "Right medial occipital artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1691M": {
+"name": "Left medial occipital artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1660+FJ1662+FJ1663+FJ1673+FJ1692+FJ1693+FJ1694+FJ1717+FJ1718+FJ1729": {
+"name": "Right middle cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1660M+FJ1662M+FJ1663M+FJ1673M+FJ1692M+FJ1693M+FJ1694M+FJ1717M+FJ1718M+FJ1729M": {
+"name": "Left middle cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1695": {
+"name": "Right ophthalmic artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1695M": {
+"name": "Left ophthalmic artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1671+FJ1699": {
+"name": "Right pericallosal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1671M+FJ1699M": {
+"name": "Left pericallosal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1712": {
+"name": "Right polar temporal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1712M": {
+"name": "Left polar temporal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1684+FJ1689": {
+"name": "Right pontine artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1684M+FJ1689M": {
+"name": "Left pontine artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1714+FJ1721+FJ1723": {
+"name": "Right posterior cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1714M+FJ1721M+FJ1723M": {
+"name": "Left posterior cerebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1679+FJ1713": {
+"name": "Right posterior communicating artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1679M+FJ1713M": {
+"name": "Left posterior communicating artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1700+FJ1701+FJ1702+FJ1703+FJ1704+FJ1705+FJ1706+FJ1707+FJ1708+FJ1709+FJ1710+FJ1711+FJ1715": {
+"name": "Right posterior inferior cerebellar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1700M+FJ1701M+FJ1702M+FJ1703M+FJ1704M+FJ1705M+FJ1706M+FJ1707M+FJ1708M+FJ1709M+FJ1710M+FJ1711M+FJ1715M": {
+"name": "Left posterior inferior cerebellar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1727": {
+"name": "Right posterior medial choroidal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1727M": {
+"name": "Left posterior medial choroidal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1716": {
+"name": "Right posterior parietal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1716M": {
+"name": "Left posterior parietal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1724": {
+"name": "Right prefrontal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1724M": {
+"name": "Left prefrontal artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1677+FJ1678": {
+"name": "Right splenial artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1677M+FJ1678M": {
+"name": "Left splenial artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2308": {
+"name": "Right superficial cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2256": {
+"name": "Left superficial cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1683+FJ1688+FJ1726+FJ1728": {
+"name": "Right superior cerebellar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1683M+FJ1688M+FJ1726M+FJ1728M": {
+"name": "Left superior cerebellar artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1675": {
+"name": "Right thalamogeniculate artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1675M": {
+"name": "Left thalamogeniculate artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1720": {
+"name": "Right thalamoperforating artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1720M": {
+"name": "Left thalamoperforating artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2307": {
+"name": "Right thyrocervical trunk",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2255": {
+"name": "Left thyrocervical trunk",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2309": {
+"name": "Right transverse cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2257": {
+"name": "Left transverse cervical artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1725": {
+"name": "Right vertebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1725M": {
+"name": "Left vertebral artery",
+"region": "Head and neck vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3585": {
+"name": "Right internal jugular vein",
+"region": "Head and neck vessels",
+"group": "Veins",
+"common": "jugular",
+"color": "#4a76bd"
+},
+"FJ3485": {
+"name": "Left internal jugular vein",
+"region": "Head and neck vessels",
+"group": "Veins",
+"common": "jugular",
+"color": "#4a76bd"
+},
+"FJ3417": {
+"name": "Brachiocephalic artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1933": {
+"name": "Bronchial artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1934": {
+"name": "Esophageal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1939": {
+"name": "Right first posterior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1973": {
+"name": "Left first posterior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1937": {
+"name": "Right internal thoracic artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1972": {
+"name": "Left internal thoracic artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1938": {
+"name": "Right lateral thoracic artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1976": {
+"name": "Left lateral thoracic artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1961+FJ1975": {
+"name": "Posterior intercostal arteries",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1950": {
+"name": "Right second posterior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1974": {
+"name": "Left second posterior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3579": {
+"name": "Right subclavian artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3479": {
+"name": "Left subclavian artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1935": {
+"name": "Right superior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1970": {
+"name": "Left superior intercostal artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2263+FJ2282+FJ2304+FJ2361": {
+"name": "Right thoraco-acromial artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2211+FJ2230+FJ2252+FJ2330": {
+"name": "Left thoraco-acromial artery",
+"region": "Chest vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1981": {
+"name": "Accessory hemiazygos vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1985+FJ1994": {
+"name": "Anterior intercostal veins",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3416": {
+"name": "Azygos vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3583": {
+"name": "Right brachiocephalic vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3482": {
+"name": "Left brachiocephalic vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1993": {
+"name": "Internal thoracic vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2285": {
+"name": "Right lateral thoracic vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2233": {
+"name": "Left lateral thoracic vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3587": {
+"name": "Right subclavian vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3486": {
+"name": "Left subclavian vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1991": {
+"name": "Right superior intercostal vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1986": {
+"name": "Left superior intercostal vein",
+"region": "Chest vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3406": {
+"name": "Anterior cecal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3401": {
+"name": "Anterior inferior pancreaticoduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3409": {
+"name": "Anterior superior pancreaticoduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3410": {
+"name": "Appendicular artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3419": {
+"name": "Caudal pancreatic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1846+FJ2013+FJ3421": {
+"name": "Celiac trunk",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "coeliac trunk",
+"color": "#d6362c"
+},
+"FJ3590": {
+"name": "Right colic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3399+FJ3428+FJ3494": {
+"name": "Left colic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3565": {
+"name": "Right common iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3464": {
+"name": "Left common iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3592+FJ3593": {
+"name": "Right dorsal artery of penis",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3496+FJ3497": {
+"name": "Left dorsal artery of penis",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3430": {
+"name": "Dorsal pancreatic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3567": {
+"name": "Right external iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3466": {
+"name": "Left external iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3594": {
+"name": "Right gastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3499": {
+"name": "Left gastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3596": {
+"name": "Right gastro-epiploic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3501": {
+"name": "Left gastro-epiploic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3432": {
+"name": "Gastroduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3433": {
+"name": "Great pancreatic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1874+FJ1916+FJ1924+FJ2386+FJ2394+FJ3075+FJ3076+FJ3077+FJ3078+FJ3081+FJ3091+FJ3092+FJ3093+FJ3095+FJ3106+FJ3107+FJ3114+FJ3115+FJ3116+FJ3117": {
+"name": "Hepatic arteries",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3437": {
+"name": "Ileal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2034+FJ3414+FJ3439": {
+"name": "Ileocolic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3604": {
+"name": "Right inferior epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3511": {
+"name": "Left inferior epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3442": {
+"name": "Inferior mesenteric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3444": {
+"name": "Inferior pancreatic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3446": {
+"name": "Inferior pancreaticoduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3619+FJ3620+FJ3621+FJ3622+FJ3623+FJ3624+FJ3625+FJ3626": {
+"name": "Right inferior phrenic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3514+FJ3515+FJ3516+FJ3517+FJ3518+FJ3519+FJ3520": {
+"name": "Left inferior phrenic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3584": {
+"name": "Right inferior suprarenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3467": {
+"name": "Left inferior suprarenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3569": {
+"name": "Right internal iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3468": {
+"name": "Left internal iliac artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3632+FJ3636": {
+"name": "Lumbar artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3534": {
+"name": "Marginal artery of colon",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2025": {
+"name": "Marginal colic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3542": {
+"name": "Middle colic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3586": {
+"name": "Right middle suprarenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3472": {
+"name": "Left middle suprarenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1969": {
+"name": "Right musculophrenic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1979": {
+"name": "Left musculophrenic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3553": {
+"name": "Posterior cecal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3546": {
+"name": "Posterior inferior pancreaticoduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3557": {
+"name": "Posterior superior pancreaticoduodenal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2038+FJ2042+FJ2043+FJ2045+FJ3558+FJ3559+FJ3560+FJ3561+FJ3562+FJ3563+FJ3573+FJ3574+FJ3575+FJ3576+FJ3581+FJ3582": {
+"name": "Right renal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2046+FJ2049+FJ2052+FJ2053+FJ2054+FJ3458+FJ3459+FJ3460+FJ3461+FJ3462+FJ3463+FJ3473+FJ3474+FJ3475+FJ3476+FJ3481": {
+"name": "Left renal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3638": {
+"name": "Sigmoid artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2562+FJ3420+FJ3544+FJ3640": {
+"name": "Splenic artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1967": {
+"name": "Right subcostal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1977": {
+"name": "Left subcostal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3614": {
+"name": "Right superficial epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3529": {
+"name": "Left superficial epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1936": {
+"name": "Right superior epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1971": {
+"name": "Left superior epigastric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ1928+FJ2011+FJ3644": {
+"name": "Superior mesenteric artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3656": {
+"name": "Superior rectal artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3617": {
+"name": "Right testicular artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3532": {
+"name": "Left testicular artery",
+"region": "Abdomen and pelvis vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ3589": {
+"name": "Right ascending lumbar vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3493+FJ3658": {
+"name": "Left ascending lumbar vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3591": {
+"name": "Right colic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3400+FJ3429+FJ3495": {
+"name": "Left colic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3566": {
+"name": "Right common iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3465": {
+"name": "Left common iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2056": {
+"name": "Deep dorsal vein of penis",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3568": {
+"name": "Right external iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3484+FJ3522+FJ3523+FJ3524": {
+"name": "Left external iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3595": {
+"name": "Right gastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3500": {
+"name": "Left gastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3597": {
+"name": "Right gastroepiploic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3502": {
+"name": "Left gastroepiploic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3434": {
+"name": "Hemiazygos vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1853+FJ1893+FJ1913+FJ1914+FJ2404+FJ2405+FJ3073+FJ3074+FJ3082+FJ3102+FJ3111+FJ3112+FJ3113+FJ3122+FJ3124+FJ3125+FJ3126+FJ3127+FJ3128": {
+"name": "Hepatic portal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1867+FJ2414+FJ2415+FJ2416+FJ3083+FJ3084+FJ3085+FJ3086+FJ3097+FJ3098+FJ3099+FJ3100+FJ3101+FJ3118+FJ3119+FJ3120+FJ3121": {
+"name": "Hepatic veins",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3438": {
+"name": "Ileal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3415+FJ3440": {
+"name": "Ileocolic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3603": {
+"name": "Right iliolumbar vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3510": {
+"name": "Left iliolumbar vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3605": {
+"name": "Right inferior epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3512": {
+"name": "Left inferior epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3606": {
+"name": "Right inferior gluteal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3513": {
+"name": "Left inferior gluteal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3443": {
+"name": "Inferior mesenteric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3447+FJ3448+FJ3449+FJ3450+FJ3451+FJ3452": {
+"name": "Inferior phrenic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3570+FJ3571+FJ3572+FJ3607+FJ3608+FJ3609": {
+"name": "Right internal iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3469+FJ3470+FJ3471": {
+"name": "Left internal iliac vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3610": {
+"name": "Right internal pudendal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3525": {
+"name": "Left internal pudendal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3611": {
+"name": "Right lateral sacral vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3526": {
+"name": "Left lateral sacral vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3631+FJ3635": {
+"name": "Lumbar vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3541": {
+"name": "Median sacral vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3543": {
+"name": "Middle colic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1996": {
+"name": "Right musculophrenic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1988": {
+"name": "Left musculophrenic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3612": {
+"name": "Right obturator vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3527": {
+"name": "Left obturator vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3545+FJ3646+FJ3655": {
+"name": "Pancreaticoduodenal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3577+FJ3578": {
+"name": "Right renal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3477+FJ3478": {
+"name": "Left renal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3639": {
+"name": "Sigmoid vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3641": {
+"name": "Splenic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1995": {
+"name": "Right subcostal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ1987": {
+"name": "Left subcostal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3637+FJ2208": {
+"name": "Right superficial dorsal vein of penis",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3426": {
+"name": "Left superficial dorsal vein of penis",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2178": {
+"name": "Right superficial epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2122": {
+"name": "Left superficial epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3615": {
+"name": "Right superior epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3530": {
+"name": "Left superior epigastric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3616": {
+"name": "Right superior gluteal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3531": {
+"name": "Left superior gluteal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3647": {
+"name": "Superior mesenteric vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3648+FJ3649+FJ3650+FJ3651+FJ3652+FJ3653+FJ3654": {
+"name": "Superior phrenic vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3657": {
+"name": "Superior rectal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3580": {
+"name": "Right suprarenal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3480": {
+"name": "Left suprarenal vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3618": {
+"name": "Right testicular vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ3533": {
+"name": "Left testicular vein",
+"region": "Abdomen and pelvis vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2264": {
+"name": "Right anterior circumflex humeral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2212": {
+"name": "Left anterior circumflex humeral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2266": {
+"name": "Right anterior interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2214": {
+"name": "Left anterior interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2311": {
+"name": "Right anterior ulnar recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2259": {
+"name": "Left anterior ulnar recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2371+FJ2372": {
+"name": "Right arteria princeps pollicis",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2338+FJ2339": {
+"name": "Left arteria princeps pollicis",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2342+FJ2363": {
+"name": "Right arteria radialis indicis",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2314+FJ2332": {
+"name": "Left arteria radialis indicis",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2268": {
+"name": "Right axillary artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2216": {
+"name": "Left axillary artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2271": {
+"name": "Right brachial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2219": {
+"name": "Left brachial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2273": {
+"name": "Right circumflex scapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2221": {
+"name": "Left circumflex scapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2275": {
+"name": "Right common interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2223": {
+"name": "Left common interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2262+FJ2277+FJ2362": {
+"name": "Right deep brachial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2225+FJ2261+FJ2331": {
+"name": "Left deep brachial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2279": {
+"name": "Right deep palmar arch",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2227": {
+"name": "Left deep palmar arch",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2093+FJ2197+FJ2318+FJ2346": {
+"name": "Dorsal digital arteries",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2347+FJ2348": {
+"name": "Dorsal metacarpal arteries",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2284": {
+"name": "Right dorsal scapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2232": {
+"name": "Left dorsal scapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2343": {
+"name": "Right first common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2315": {
+"name": "Left first common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2370": {
+"name": "Right fourth common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2337": {
+"name": "Left fourth common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2267": {
+"name": "Right inferior ulnar collateral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2215": {
+"name": "Left inferior ulnar collateral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2368": {
+"name": "Right lateral proper palmar digital artery of little finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2336": {
+"name": "Left lateral proper palmar digital artery of little finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2365": {
+"name": "Right lateral proper palmar digital artery of middle finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2334": {
+"name": "Left lateral proper palmar digital artery of middle finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2366": {
+"name": "Right lateral proper palmar digital artery of ring finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2335": {
+"name": "Left lateral proper palmar digital artery of ring finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2364": {
+"name": "Right medial proper palmar digital artery of index finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2333": {
+"name": "Left medial proper palmar digital artery of index finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2367": {
+"name": "Medial proper palmar digital artery of middle finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2369": {
+"name": "Right medial proper palmar digital artery of ring finger",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2289": {
+"name": "Right palmar metacarpal artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2237": {
+"name": "Left palmar metacarpal artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2291+FJ2292": {
+"name": "Right posterior circumflex humeral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2239+FJ2240": {
+"name": "Left posterior circumflex humeral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2293": {
+"name": "Right posterior ulnar recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2241": {
+"name": "Left posterior ulnar recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2283+FJ2294": {
+"name": "Right radial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2231+FJ2242": {
+"name": "Left radial artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2295": {
+"name": "Right radial recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2243": {
+"name": "Left radial recurrent artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2297": {
+"name": "Right recurrent interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2245": {
+"name": "Left recurrent interosseous artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2344": {
+"name": "Right second common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2316": {
+"name": "Left second common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2298": {
+"name": "Right subscapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2246": {
+"name": "Left subscapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2300": {
+"name": "Right superficial palmar arterial arch",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2248": {
+"name": "Left superficial palmar arterial arch",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2373": {
+"name": "Right superior ulnar collateral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2374": {
+"name": "Left superior ulnar collateral artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2303": {
+"name": "Right suprascapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2251": {
+"name": "Left suprascapular artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2345": {
+"name": "Right third common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2317": {
+"name": "Left third common palmar digital artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2305": {
+"name": "Right thoracodorsal artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2253": {
+"name": "Left thoracodorsal artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2288+FJ2310": {
+"name": "Right ulnar artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2236+FJ2258": {
+"name": "Left ulnar artery",
+"region": "Arm and hand vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2265": {
+"name": "Right anterior circumflex humeral vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2213": {
+"name": "Left anterior circumflex humeral vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2269": {
+"name": "Right axillary vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2217": {
+"name": "Left axillary vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2270": {
+"name": "Right basilic vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2218": {
+"name": "Left basilic vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2272": {
+"name": "Right cephalic vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2220": {
+"name": "Left cephalic vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2274": {
+"name": "Right circumflex scapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2222": {
+"name": "Left circumflex scapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2322+FJ2352": {
+"name": "Common palmar digital vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2281": {
+"name": "Right deep palmar venous arch",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2229": {
+"name": "Left deep palmar venous arch",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2280": {
+"name": "Right dorsal venous network of hand",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2228": {
+"name": "Left dorsal venous network of hand",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2341": {
+"name": "Right medial brachial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2313": {
+"name": "Left medial brachial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2286": {
+"name": "Right median antebrachial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2234": {
+"name": "Left median antebrachial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2287": {
+"name": "Right median cubital vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2235": {
+"name": "Left median cubital vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2290+FJ2350+FJ2353": {
+"name": "Right palmar metacarpal vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2238+FJ2320+FJ2323": {
+"name": "Left palmar metacarpal vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2354+FJ2355": {
+"name": "Right proper palmar digital vein of index finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2324+FJ2325": {
+"name": "Left proper palmar digital vein of index finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2349+FJ2351+FJ2360": {
+"name": "Right proper palmar digital vein of little finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2319+FJ2321+FJ2329": {
+"name": "Left proper palmar digital vein of little finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2356+FJ2357": {
+"name": "Right proper palmar digital vein of middle finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2326+FJ2340": {
+"name": "Left proper palmar digital vein of middle finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2358+FJ2359": {
+"name": "Right proper palmar digital vein of ring finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2327+FJ2328": {
+"name": "Left proper palmar digital vein of ring finger",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2296": {
+"name": "Right radial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2244": {
+"name": "Left radial vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2299": {
+"name": "Right subscapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2247": {
+"name": "Left subscapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2301": {
+"name": "Right superficial palmar venous arch",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2249": {
+"name": "Left superficial palmar venous arch",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2302": {
+"name": "Right suprascapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2250": {
+"name": "Left suprascapular vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2306": {
+"name": "Right thoracodorsal vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2254": {
+"name": "Left thoracodorsal vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2312": {
+"name": "Right ulnar vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2260": {
+"name": "Left ulnar vein",
+"region": "Arm and hand vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2130": {
+"name": "Right anterior tibial artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2065": {
+"name": "Left anterior tibial artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2131": {
+"name": "Right anterior tibial recurrent artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2066": {
+"name": "Left anterior tibial recurrent artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2133": {
+"name": "Right arcuate artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2067": {
+"name": "Left arcuate artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2092+FJ2196": {
+"name": "Common plantar digital arteries",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2136": {
+"name": "Right deep plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2068": {
+"name": "Left deep plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2137": {
+"name": "Right descending genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2069": {
+"name": "Left descending genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2072+FJ2141": {
+"name": "Digital artery of foot",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2055": {
+"name": "Right dorsalis pedis artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2073": {
+"name": "Left dorsalis pedis artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2143": {
+"name": "Right femoral artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2074": {
+"name": "Left femoral artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2150": {
+"name": "Right inferior lateral genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2076": {
+"name": "Left inferior lateral genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2152": {
+"name": "Right inferior medial genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2077": {
+"name": "Left inferior medial genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2057+FJ2158": {
+"name": "Right lateral circumflex femoral artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2063+FJ2078": {
+"name": "Left lateral circumflex femoral artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2159+FJ2058": {
+"name": "Right lateral plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2079+FJ2064": {
+"name": "Left lateral plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2162": {
+"name": "Right lateral superior genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2080": {
+"name": "Left lateral superior genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2163": {
+"name": "Right lateral tarsal artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2081": {
+"name": "Left lateral tarsal artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2164": {
+"name": "Right medial plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2082": {
+"name": "Left medial plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2166": {
+"name": "Right medial superior genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2083": {
+"name": "Left medial superior genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2167": {
+"name": "Right middle genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2084": {
+"name": "Left middle genicular artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2090+FJ2094+FJ2127+FJ2203": {
+"name": "Perforating arteries",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2169": {
+"name": "Right plantar arch",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2085": {
+"name": "Left plantar arch",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2095+FJ2204+FJ2205": {
+"name": "Plantar digital arteries proper",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2096+FJ2206": {
+"name": "Plantar metatarsal artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2170": {
+"name": "Right popliteal artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2086": {
+"name": "Left popliteal artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2172+FJ2195": {
+"name": "Right posterior tibial artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2087+FJ2091": {
+"name": "Left posterior tibial artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2179": {
+"name": "Right superficial medial plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2089": {
+"name": "Left superficial medial plantar artery",
+"region": "Leg and foot vessels",
+"group": "Arteries",
+"common": "",
+"color": "#d6362c"
+},
+"FJ2132+FJ2193": {
+"name": "Right anterior tibial vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2097+FJ2183": {
+"name": "Left anterior tibial vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2135": {
+"name": "Right deep femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2099": {
+"name": "Left deep femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2185+FJ2198": {
+"name": "Dorsal digital veins",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2186+FJ2199": {
+"name": "Dorsal metatarsal vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2061+FJ2062": {
+"name": "Right dorsal venous arch of foot",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2059+FJ2060": {
+"name": "Left dorsal venous arch of foot",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2144": {
+"name": "Right femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2102": {
+"name": "Left femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2190+FJ2194+FJ2200": {
+"name": "Right fibular vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2184+FJ2187": {
+"name": "Left fibular vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2151+FJ2153+FJ2181+FJ2182": {
+"name": "Right genicular vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2107+FJ2108+FJ2124+FJ2125": {
+"name": "Left genicular vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2145": {
+"name": "Right great saphenous vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "long saphenous vein",
+"color": "#4a76bd"
+},
+"FJ2103": {
+"name": "Left great saphenous vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "long saphenous vein",
+"color": "#4a76bd"
+},
+"FJ2201": {
+"name": "Right lateral circumflex femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2188": {
+"name": "Left lateral circumflex femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2202": {
+"name": "Right medial circumflex femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2189": {
+"name": "Left medial circumflex femoral vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2100+FJ2119+FJ2138+FJ2174+FJ2192": {
+"name": "Perforating veins",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2120+FJ2175": {
+"name": "Plantar digital veins",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2191+FJ2207": {
+"name": "Plantar metatarsal vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2113+FJ2115+FJ2160+FJ2165": {
+"name": "Plantar venous arch",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2129": {
+"name": "Right plantar venous arch of foot",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2128": {
+"name": "Left plantar venous arch of foot",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2171": {
+"name": "Right popliteal vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2117": {
+"name": "Left popliteal vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2173": {
+"name": "Right posterior tibial vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2118": {
+"name": "Left posterior tibial vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "",
+"color": "#4a76bd"
+},
+"FJ2176": {
+"name": "Right small saphenous vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "short saphenous vein",
+"color": "#4a76bd"
+},
+"FJ2121": {
+"name": "Left small saphenous vein",
+"region": "Leg and foot vessels",
+"group": "Veins",
+"common": "short saphenous vein",
+"color": "#4a76bd"
+}
+}

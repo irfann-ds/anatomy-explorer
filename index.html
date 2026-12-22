@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anatomy Explorer</title>
+<meta name="description" content="Explore the human body in 3D: 1,159 bones, muscles, organs, vessels and nerves, each with an explanation.">
+<!-- Keeps the site out of search results until an expert has reviewed the text. Remove this line to be listed. -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Anatomy Explorer">
+<meta property="og:description" content="Explore the human body in 3D, part by part.">
+<meta property="og:image" content="https://irfann-ds.github.io/anatomy-explorer/preview.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script>
+  // The whole body starts with the muscles, so fetch them right away.
+  if (!location.hash) document.head.insertAdjacentHTML('beforeend', '<link rel="preload" href="models/muscles.glb" as="fetch" crossorigin>');
+</script>
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.min.js", "three/addons/": "./vendor/addons/" } }
+</script>
+<link rel="modulepreload" href="vendor/three.module.min.js">
+<link rel="modulepreload" href="vendor/three.core.min.js">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <h1>Anatomy Explorer</h1>
+  <nav id="systems" aria-label="Body systems"></nav>
+</header>
+<main>
+  <canvas id="view" aria-label="3D human body. Use the list to select body parts by keyboard."></canvas>
+  <p id="status" role="status">Loading model…</p>
+  <button id="reset" type="button">Reset view</button>
+</main>
+<section id="info" aria-live="polite">
+  <h2 id="name"></h2>
+  <p id="common"></p>
+  <p id="place"></p>
+  <p id="text"></p>
+  <div id="more"></div>
+  <details id="about">
+    <summary>Sources and review status</summary>
+    <ul id="sources"></ul>
+    <p>Written for this site from the sources above, for general learning rather than medical advice. Not yet reviewed by an anatomy expert.</p>
+  </details>
+</section>
+<aside>
+  <input id="search" type="search" placeholder="Search, e.g. biceps or aorta" aria-label="Search all body parts" autocomplete="off">
+  <details id="layers">
+    <summary>Layers</summary>
+    <div>
+      <label for="muscles">Muscles</label><input id="muscles" type="range" min="0" max="100" step="5">
+      <label for="bones">Bones</label><input id="bones" type="range" min="0" max="100" step="5">
+      <label for="organs">Organs</label><input id="organs" type="range" min="0" max="100" step="5">
+      <label for="vessels">Vessels</label><input id="vessels" type="range" min="0" max="100" step="5">
+      <label for="nerves">Nerves</label><input id="nerves" type="range" min="0" max="100" step="5">
+    </div>
+  </details>
+  <div id="list"></div>
+  <footer>
+    Model: BodyParts3D, © The Database Center for Life Science. Muscles, vessels and nerves:
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Bones and organs:
+    <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en">CC BY-SA 2.1 Japan</a>.
+    Skeleton simplified by <a href="https://github.com/organui/skeleton-3d">OrganUI</a>. Modified: simplified and recolored. Limb, head and branch vessels are fitted from a second model, so their positions are approximate.
+    <a href="models/ATTRIBUTION.md">Details</a>
+  </footer>
+</aside>
+</body>
+</html>

@@ -1,0 +1,219 @@
+{
+"FJ1333": {
+"name": "Right anterior ethmoidal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1283": {
+"name": "Left anterior ethmoidal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1339+FJ1370": {
+"name": "Right ciliary ganglion",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1288+FJ1319": {
+"name": "Left ciliary ganglion",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1341": {
+"name": "Right frontal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1290": {
+"name": "Left frontal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1347": {
+"name": "Right infratrochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1296": {
+"name": "Left infratrochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1351": {
+"name": "Right lacrimal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1300": {
+"name": "Left lacrimal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1369": {
+"name": "Right long ciliary nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1318": {
+"name": "Left long ciliary nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1361+FJ1362": {
+"name": "Right nasociliary nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1310+FJ1311": {
+"name": "Left nasociliary nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1344+FJ1372": {
+"name": "Right oculomotor nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve III",
+"color": "#e6c653"
+},
+"FJ1293+FJ1321": {
+"name": "Left oculomotor nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve III",
+"color": "#e6c653"
+},
+"FJ1363": {
+"name": "Right ophthalmic nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve V1",
+"color": "#e6c653"
+},
+"FJ1312": {
+"name": "Left ophthalmic nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve V1",
+"color": "#e6c653"
+},
+"FJ1771+FJ1818": {
+"name": "Optic chiasm",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1364+FJ1819": {
+"name": "Right optic nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve II",
+"color": "#e6c653"
+},
+"FJ1313+FJ1772": {
+"name": "Left optic nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve II",
+"color": "#e6c653"
+},
+"FJ1820": {
+"name": "Right optic tract",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1773": {
+"name": "Left optic tract",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1366": {
+"name": "Right posterior ethmoidal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1315": {
+"name": "Left posterior ethmoidal nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1376": {
+"name": "Right supra-orbital nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1325": {
+"name": "Left supra-orbital nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1377": {
+"name": "Right supratrochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1326": {
+"name": "Left supratrochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "",
+"color": "#e6c653"
+},
+"FJ1381": {
+"name": "Right trochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve IV",
+"color": "#e6c653"
+},
+"FJ1330": {
+"name": "Left trochlear nerve",
+"region": "Cranial nerves",
+"group": "Nerves of the eye",
+"common": "cranial nerve IV",
+"color": "#e6c653"
+}
+}

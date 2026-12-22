@@ -1,0 +1,1454 @@
+{
+"FMA52734": {
+"name": "Frontal bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52788": {
+"name": "Right parietal bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52789": {
+"name": "Left parietal bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52735": {
+"name": "Occipital bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52738": {
+"name": "Right temporal bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52739": {
+"name": "Left temporal bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52736": {
+"name": "Sphenoid bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA52740": {
+"name": "Ethmoid bone",
+"region": "Skull",
+"group": "Cranial bones",
+"common": ""
+},
+"FMA53647": {
+"name": "Right nasal bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA53645": {
+"name": "Right lacrimal bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA52892": {
+"name": "Right zygomatic bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": "cheekbone"
+},
+"FMA53649": {
+"name": "Right maxilla",
+"region": "Skull",
+"group": "Facial bones",
+"common": "upper jaw"
+},
+"FMA53655": {
+"name": "Right palatine bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA54737": {
+"name": "Right inferior nasal concha",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA53648": {
+"name": "Left nasal bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA53646": {
+"name": "Left lacrimal bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA52893": {
+"name": "Left zygomatic bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": "cheekbone"
+},
+"FMA53650": {
+"name": "Left maxilla",
+"region": "Skull",
+"group": "Facial bones",
+"common": "upper jaw"
+},
+"FMA53656": {
+"name": "Left palatine bone",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA54738": {
+"name": "Left inferior nasal concha",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA9710": {
+"name": "Vomer",
+"region": "Skull",
+"group": "Facial bones",
+"common": ""
+},
+"FMA52748": {
+"name": "Mandible",
+"region": "Skull",
+"group": "Facial bones",
+"common": "lower jaw"
+},
+"FMA52749": {
+"name": "Hyoid bone",
+"region": "Skull",
+"group": "",
+"common": ""
+},
+"FMA12519": {
+"name": "Atlas (C1)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12520": {
+"name": "Axis (C2)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12521": {
+"name": "Third cervical vertebra (C3)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12522": {
+"name": "Fourth cervical vertebra (C4)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12523": {
+"name": "Fifth cervical vertebra (C5)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12524": {
+"name": "Sixth cervical vertebra (C6)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA12525": {
+"name": "Seventh cervical vertebra (C7)",
+"region": "Vertebral column",
+"group": "Cervical vertebrae",
+"common": ""
+},
+"FMA9165": {
+"name": "First thoracic vertebra (T1)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9187": {
+"name": "Second thoracic vertebra (T2)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9209": {
+"name": "Third thoracic vertebra (T3)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9248": {
+"name": "Fourth thoracic vertebra (T4)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9922": {
+"name": "Fifth thoracic vertebra (T5)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9945": {
+"name": "Sixth thoracic vertebra (T6)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9968": {
+"name": "Seventh thoracic vertebra (T7)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA9991": {
+"name": "Eighth thoracic vertebra (T8)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA10014": {
+"name": "Ninth thoracic vertebra (T9)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA10037": {
+"name": "Tenth thoracic vertebra (T10)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA10059": {
+"name": "Eleventh thoracic vertebra (T11)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA10081": {
+"name": "Twelfth thoracic vertebra (T12)",
+"region": "Vertebral column",
+"group": "Thoracic vertebrae",
+"common": ""
+},
+"FMA13072": {
+"name": "First lumbar vertebra (L1)",
+"region": "Vertebral column",
+"group": "Lumbar vertebrae",
+"common": ""
+},
+"FMA13073": {
+"name": "Second lumbar vertebra (L2)",
+"region": "Vertebral column",
+"group": "Lumbar vertebrae",
+"common": ""
+},
+"FMA13074": {
+"name": "Third lumbar vertebra (L3)",
+"region": "Vertebral column",
+"group": "Lumbar vertebrae",
+"common": ""
+},
+"FMA13075": {
+"name": "Fourth lumbar vertebra (L4)",
+"region": "Vertebral column",
+"group": "Lumbar vertebrae",
+"common": ""
+},
+"FMA13076": {
+"name": "Fifth lumbar vertebra (L5)",
+"region": "Vertebral column",
+"group": "Lumbar vertebrae",
+"common": ""
+},
+"FMA16202": {
+"name": "Sacrum",
+"region": "Vertebral column",
+"group": "",
+"common": ""
+},
+"FMA25058": {
+"name": "Intervertebral disc C2–C3",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13896": {
+"name": "Intervertebral disc C3–C4",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13897": {
+"name": "Intervertebral disc C4–C5",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13898": {
+"name": "Intervertebral disc C5–C6",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13899": {
+"name": "Intervertebral disc C6–C7",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13900": {
+"name": "Intervertebral disc C7–T1",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA10458": {
+"name": "Intervertebral disc T1–T2",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13495": {
+"name": "Intervertebral disc T2–T3",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13500": {
+"name": "Intervertebral disc T3–T4",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13501": {
+"name": "Intervertebral disc T4–T5",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13502": {
+"name": "Intervertebral disc T5–T6",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13503": {
+"name": "Intervertebral disc T6–T7",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13504": {
+"name": "Intervertebral disc T7–T8",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13505": {
+"name": "Intervertebral disc T8–T9",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13506": {
+"name": "Intervertebral disc T9–T10",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13507": {
+"name": "Intervertebral disc T10–T11",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13508": {
+"name": "Intervertebral disc T11–T12",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA13509": {
+"name": "Intervertebral disc T12–L1",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA16033": {
+"name": "Intervertebral disc L1–L2",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA16034": {
+"name": "Intervertebral disc L2–L3",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA16035": {
+"name": "Intervertebral disc L3–L4",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA16036": {
+"name": "Intervertebral disc L4–L5",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA16037": {
+"name": "Intervertebral disc L5–S1",
+"region": "Vertebral column",
+"group": "Intervertebral discs",
+"common": ""
+},
+"FMA7486": {
+"name": "Manubrium of sternum",
+"region": "Thorax",
+"group": "Sternum",
+"common": "breastbone"
+},
+"FMA7487": {
+"name": "Body of sternum",
+"region": "Thorax",
+"group": "Sternum",
+"common": "breastbone"
+},
+"FMA7488": {
+"name": "Xiphoid process",
+"region": "Thorax",
+"group": "Sternum",
+"common": ""
+},
+"FMA7857": {
+"name": "Right first rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA7882": {
+"name": "Right second rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA7909": {
+"name": "Right third rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA7957": {
+"name": "Right fourth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8066": {
+"name": "Right fifth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8175": {
+"name": "Right sixth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8229": {
+"name": "Right seventh rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8283": {
+"name": "Right eighth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8364": {
+"name": "Right ninth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8445": {
+"name": "Right tenth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8531": {
+"name": "Right eleventh rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA8533": {
+"name": "Right twelfth rib",
+"region": "Thorax",
+"group": "Right ribs",
+"common": ""
+},
+"FMA7987": {
+"name": "Left first rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8012": {
+"name": "Left second rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8039": {
+"name": "Left third rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8148": {
+"name": "Left fourth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8093": {
+"name": "Left fifth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8202": {
+"name": "Left sixth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8256": {
+"name": "Left seventh rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8310": {
+"name": "Left eighth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8391": {
+"name": "Left ninth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8472": {
+"name": "Left tenth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8532": {
+"name": "Left eleventh rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA8534": {
+"name": "Left twelfth rib",
+"region": "Thorax",
+"group": "Left ribs",
+"common": ""
+},
+"FMA7875": {
+"name": "Right first costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA7886": {
+"name": "Right second costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA7913": {
+"name": "Right third costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA7976": {
+"name": "Right fourth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8070": {
+"name": "Right fifth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8194": {
+"name": "Right sixth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8248": {
+"name": "Right seventh costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"BP28": {
+"name": "Right lower costal cartilages",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8005": {
+"name": "Left first costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8031": {
+"name": "Left second costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8058": {
+"name": "Left third costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8167": {
+"name": "Left fourth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8112": {
+"name": "Left fifth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8221": {
+"name": "Left sixth costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA8275": {
+"name": "Left seventh costal cartilage",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"BP24": {
+"name": "Left lower costal cartilages",
+"region": "Thorax",
+"group": "Costal cartilages",
+"common": ""
+},
+"FMA13322": {
+"name": "Right clavicle",
+"region": "Right upper limb",
+"group": "Shoulder girdle",
+"common": "collarbone"
+},
+"FMA13395": {
+"name": "Right scapula",
+"region": "Right upper limb",
+"group": "Shoulder girdle",
+"common": "shoulder blade"
+},
+"FMA23130": {
+"name": "Right humerus",
+"region": "Right upper limb",
+"group": "Arm and forearm",
+"common": "upper arm bone"
+},
+"FMA23464": {
+"name": "Right radius",
+"region": "Right upper limb",
+"group": "Arm and forearm",
+"common": ""
+},
+"FMA23467": {
+"name": "Right ulna",
+"region": "Right upper limb",
+"group": "Arm and forearm",
+"common": ""
+},
+"FMA24435": {
+"name": "Right scaphoid",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24437": {
+"name": "Right lunate",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24439": {
+"name": "Right triquetral",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24441": {
+"name": "Right pisiform",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24443": {
+"name": "Right trapezium",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA23725": {
+"name": "Right trapezoid",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24446": {
+"name": "Right capitate",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24448": {
+"name": "Right hamate",
+"region": "Right upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24464": {
+"name": "Right first metacarpal bone",
+"region": "Right upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24466": {
+"name": "Right second metacarpal bone",
+"region": "Right upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24468": {
+"name": "Right third metacarpal bone",
+"region": "Right upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24470": {
+"name": "Right fourth metacarpal bone",
+"region": "Right upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24472": {
+"name": "Right fifth metacarpal bone",
+"region": "Right upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24450": {
+"name": "Right thumb, proximal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24451": {
+"name": "Right index finger, proximal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24452": {
+"name": "Right middle finger, proximal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24453": {
+"name": "Right ring finger, proximal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24454": {
+"name": "Right little finger, proximal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24455": {
+"name": "Right index finger, middle phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24456": {
+"name": "Right middle finger, middle phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24457": {
+"name": "Right ring finger, middle phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24458": {
+"name": "Right little finger, middle phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24459": {
+"name": "Right thumb, distal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24460": {
+"name": "Right index finger, distal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24461": {
+"name": "Right middle finger, distal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24462": {
+"name": "Right ring finger, distal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA24463": {
+"name": "Right little finger, distal phalanx",
+"region": "Right upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA13323": {
+"name": "Left clavicle",
+"region": "Left upper limb",
+"group": "Shoulder girdle",
+"common": "collarbone"
+},
+"FMA13396": {
+"name": "Left scapula",
+"region": "Left upper limb",
+"group": "Shoulder girdle",
+"common": "shoulder blade"
+},
+"FMA23131": {
+"name": "Left humerus",
+"region": "Left upper limb",
+"group": "Arm and forearm",
+"common": "upper arm bone"
+},
+"FMA23465": {
+"name": "Left radius",
+"region": "Left upper limb",
+"group": "Arm and forearm",
+"common": ""
+},
+"FMA23468": {
+"name": "Left ulna",
+"region": "Left upper limb",
+"group": "Arm and forearm",
+"common": ""
+},
+"FMA24436": {
+"name": "Left scaphoid",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24438": {
+"name": "Left lunate",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24440": {
+"name": "Left triquetral",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24442": {
+"name": "Left pisiform",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24444": {
+"name": "Left trapezium",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24445": {
+"name": "Left trapezoid",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24447": {
+"name": "Left capitate",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24449": {
+"name": "Left hamate",
+"region": "Left upper limb",
+"group": "Carpal bones",
+"common": ""
+},
+"FMA24465": {
+"name": "Left first metacarpal bone",
+"region": "Left upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24467": {
+"name": "Left second metacarpal bone",
+"region": "Left upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24469": {
+"name": "Left third metacarpal bone",
+"region": "Left upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24471": {
+"name": "Left fourth metacarpal bone",
+"region": "Left upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA24473": {
+"name": "Left fifth metacarpal bone",
+"region": "Left upper limb",
+"group": "Metacarpal bones",
+"common": ""
+},
+"FMA65470": {
+"name": "Left thumb, proximal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA71915": {
+"name": "Left index finger, proximal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA71908": {
+"name": "Left middle finger, proximal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA71916": {
+"name": "Left ring finger, proximal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA66791": {
+"name": "Left little finger, proximal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23938": {
+"name": "Left index finger, middle phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23940": {
+"name": "Left middle finger, middle phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23942": {
+"name": "Left ring finger, middle phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23944": {
+"name": "Left little finger, middle phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23951": {
+"name": "Left thumb, distal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23953": {
+"name": "Left index finger, distal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23955": {
+"name": "Left middle finger, distal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23957": {
+"name": "Left ring finger, distal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA23959": {
+"name": "Left little finger, distal phalanx",
+"region": "Left upper limb",
+"group": "Phalanges of the hand",
+"common": ""
+},
+"FMA16586": {
+"name": "Right hip bone",
+"region": "Pelvis",
+"group": "",
+"common": "pelvic bone"
+},
+"FMA16587": {
+"name": "Left hip bone",
+"region": "Pelvis",
+"group": "",
+"common": "pelvic bone"
+},
+"FMA24474": {
+"name": "Right femur",
+"region": "Right lower limb",
+"group": "Thigh and leg",
+"common": "thigh bone"
+},
+"FMA24486": {
+"name": "Right patella",
+"region": "Right lower limb",
+"group": "Thigh and leg",
+"common": "kneecap"
+},
+"FMA24477": {
+"name": "Right tibia",
+"region": "Right lower limb",
+"group": "Thigh and leg",
+"common": "shin bone"
+},
+"FMA24480": {
+"name": "Right fibula",
+"region": "Right lower limb",
+"group": "Thigh and leg",
+"common": "calf bone"
+},
+"FMA24482": {
+"name": "Right talus",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": "ankle bone"
+},
+"FMA24497": {
+"name": "Right calcaneus",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": "heel bone"
+},
+"FMA24500": {
+"name": "Right navicular",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24528": {
+"name": "Right cuboid",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24521": {
+"name": "Right medial cuneiform",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24523": {
+"name": "Right intermediate cuneiform",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24525": {
+"name": "Right lateral cuneiform",
+"region": "Right lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24507": {
+"name": "Right first metatarsal bone",
+"region": "Right lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24509": {
+"name": "Right second metatarsal bone",
+"region": "Right lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24511": {
+"name": "Right third metatarsal bone",
+"region": "Right lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24513": {
+"name": "Right fourth metatarsal bone",
+"region": "Right lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24515": {
+"name": "Right fifth metatarsal bone",
+"region": "Right lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA43253": {
+"name": "Right big toe, proximal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32634": {
+"name": "Right second toe, proximal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32636": {
+"name": "Right third toe, proximal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32638": {
+"name": "Right fourth toe, proximal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32640": {
+"name": "Right little toe, proximal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32642": {
+"name": "Right second toe, middle phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32644": {
+"name": "Right third toe, middle phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32646": {
+"name": "Right fourth toe, middle phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA230986": {
+"name": "Right little toe, middle phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32650": {
+"name": "Right big toe, distal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32652": {
+"name": "Right second toe, distal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32654": {
+"name": "Right third toe, distal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32656": {
+"name": "Right fourth toe, distal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32658": {
+"name": "Right little toe, distal phalanx",
+"region": "Right lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA45097": {
+"name": "Right sesamoid bones of the foot",
+"region": "Right lower limb",
+"group": "",
+"common": ""
+},
+"FMA24475": {
+"name": "Left femur",
+"region": "Left lower limb",
+"group": "Thigh and leg",
+"common": "thigh bone"
+},
+"FMA24487": {
+"name": "Left patella",
+"region": "Left lower limb",
+"group": "Thigh and leg",
+"common": "kneecap"
+},
+"FMA24478": {
+"name": "Left tibia",
+"region": "Left lower limb",
+"group": "Thigh and leg",
+"common": "shin bone"
+},
+"FMA24481": {
+"name": "Left fibula",
+"region": "Left lower limb",
+"group": "Thigh and leg",
+"common": "calf bone"
+},
+"FMA24483": {
+"name": "Left talus",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": "ankle bone"
+},
+"FMA24498": {
+"name": "Left calcaneus",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": "heel bone"
+},
+"FMA24501": {
+"name": "Left navicular",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24529": {
+"name": "Left cuboid",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24522": {
+"name": "Left medial cuneiform",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24524": {
+"name": "Left intermediate cuneiform",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24526": {
+"name": "Left lateral cuneiform",
+"region": "Left lower limb",
+"group": "Tarsal bones",
+"common": ""
+},
+"FMA24508": {
+"name": "Left first metatarsal bone",
+"region": "Left lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24510": {
+"name": "Left second metatarsal bone",
+"region": "Left lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24512": {
+"name": "Left third metatarsal bone",
+"region": "Left lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24514": {
+"name": "Left fourth metatarsal bone",
+"region": "Left lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA24516": {
+"name": "Left fifth metatarsal bone",
+"region": "Left lower limb",
+"group": "Metatarsal bones",
+"common": ""
+},
+"FMA43254": {
+"name": "Left big toe, proximal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32635": {
+"name": "Left second toe, proximal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32637": {
+"name": "Left third toe, proximal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32639": {
+"name": "Left fourth toe, proximal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32641": {
+"name": "Left little toe, proximal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32643": {
+"name": "Left second toe, middle phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32645": {
+"name": "Left third toe, middle phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32647": {
+"name": "Left fourth toe, middle phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA230988": {
+"name": "Left little toe, middle phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32651": {
+"name": "Left big toe, distal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32653": {
+"name": "Left second toe, distal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32655": {
+"name": "Left third toe, distal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32657": {
+"name": "Left fourth toe, distal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA32659": {
+"name": "Left little toe, distal phalanx",
+"region": "Left lower limb",
+"group": "Phalanges of the foot",
+"common": ""
+},
+"FMA45098": {
+"name": "Left sesamoid bones of the foot",
+"region": "Left lower limb",
+"group": "",
+"common": ""
+}
+}
