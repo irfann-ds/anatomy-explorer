@@ -613,7 +613,8 @@
    "text": "The collarbone, a gently S-shaped bone that connects the arm and shoulder to the trunk. You can feel its whole length under the skin.",
    "sources": [
     "P30252246",
-    "8-1"
+    "8-1",
+    "P29939669"
    ],
    "more": [
     [
@@ -626,7 +627,7 @@
     ],
     [
      "Good to know",
-     "It is the most commonly broken bone in the body, often from a fall onto an outstretched arm or the shoulder."
+     "It is one of the most commonly broken bones, and the most common fracture in childhood, often from a fall onto the shoulder."
     ]
    ]
   },
@@ -999,7 +1000,9 @@
    "sources": [
     "P31082130",
     "9-6",
-    "8-4"
+    "8-4",
+    "P30969509",
+    "PM28843549"
    ],
    "more": [
     [
@@ -1012,7 +1015,7 @@
     ],
     [
      "Good to know",
-     "Its blood supply is limited, so injuries can be slow to heal. Fractures are rare, about 1 percent of all foot and ankle fractures."
+     "Its blood supply is limited, so injuries can be slow to heal. Fractures are uncommon: less than 1 percent of all fractures."
     ]
    ]
   },
@@ -2105,7 +2108,7 @@
     ],
     [
      "What it does",
-     "Its slightly milky, alkaline fluid balances the acidity of the vagina and carries enzymes that sperm need. Its muscle helps push semen out."
+     "Its thin, milky fluid carries enzymes that sperm need. Its muscle helps push semen out."
     ],
     [
      "Good to know",
@@ -2126,7 +2129,7 @@
     ],
     [
      "What it does",
-     "Its fluid is rich in the sugar fructose, which sperm use as fuel. It joins the sperm duct on the same side to form the ejaculatory duct."
+     "Its fluid is rich in the sugar fructose, which sperm use as fuel. It is slightly alkaline, which helps protect sperm from the acidity of the vagina. The gland joins the sperm duct on the same side to form the ejaculatory duct."
     ],
     [
      "Good to know",
@@ -3008,7 +3011,7 @@
     ],
     [
      "Good to know",
-     "Its name means “tightener of the side band”."
+     "Its name means “tightener of the broad band”, after the fascia lata, the wide sheet of tissue around the thigh."
     ]
    ]
   },
@@ -3690,12 +3693,13 @@
    "text": "Runs down the inside of the chest wall, supplying it and the breast.",
    "sources": [
     "P30726022",
-    "P32644668"
+    "P32644668",
+    "PMC4583587"
    ],
    "more": [
     [
      "Where it is",
-     "Behind the rib cartilages, about 2 to 3 cm to the side of the breastbone."
+     "Behind the rib cartilages, about 1 to 2 cm to the side of the breastbone."
     ],
     [
      "What it does",
@@ -3854,7 +3858,8 @@
    "text": "A large branch of the aorta that supplies the small intestine and much of the large intestine.",
    "sources": [
     "20-5",
-    "P30137844"
+    "P30137844",
+    "P29489246"
    ],
    "more": [
     [
@@ -3863,7 +3868,7 @@
     ],
     [
      "What it does",
-     "Its many branches fan out to the small intestine and to the large intestine as far as the first part of the crossing section. They join in loops, so blood can reach each stretch by more than one route."
+     "Its many branches fan out to the small intestine and to the large intestine as far as about two-thirds of the way along the crossing part of the colon. They join in loops, so blood can reach each stretch by more than one route."
     ],
     [
      "Good to know",
@@ -4287,7 +4292,7 @@
     ],
     [
      "Good to know",
-     "The trigeminal nerve's other two branches serve the cheek and upper jaw, and the lower jaw. Its name refers to its three branches."
+     "The trigeminal nerve's other two branches serve the cheek and upper jaw, and the lower jaw. The name “trigeminal” refers to these three branches."
     ]
    ]
   },
@@ -5336,51 +5341,59 @@
    ]
   },
   "second thoracic vertebra (t2)": {
-   "text": "The second thoracic vertebra, between T1 above and T3 below. The second pair of ribs attaches here.",
+   "text": "The second thoracic vertebra, between T1 above and T3 below. The second pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "third thoracic vertebra (t3)": {
-   "text": "The third thoracic vertebra, between T2 above and T4 below. The third pair of ribs attaches here.",
+   "text": "The third thoracic vertebra, between T2 above and T4 below. The third pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "fourth thoracic vertebra (t4)": {
-   "text": "The fourth thoracic vertebra, between T3 above and T5 below. The fourth pair of ribs attaches here.",
+   "text": "The fourth thoracic vertebra, between T3 above and T5 below. The fourth pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "fifth thoracic vertebra (t5)": {
-   "text": "The fifth thoracic vertebra, between T4 above and T6 below. The fifth pair of ribs attaches here.",
+   "text": "The fifth thoracic vertebra, between T4 above and T6 below. The fifth pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "sixth thoracic vertebra (t6)": {
-   "text": "The sixth thoracic vertebra, between T5 above and T7 below. The sixth pair of ribs attaches here.",
+   "text": "The sixth thoracic vertebra, between T5 above and T7 below. The sixth pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "seventh thoracic vertebra (t7)": {
-   "text": "The seventh thoracic vertebra, between T6 above and T8 below. The seventh pair of ribs attaches here.",
+   "text": "The seventh thoracic vertebra, between T6 above and T8 below. The seventh pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "eighth thoracic vertebra (t8)": {
-   "text": "The eighth thoracic vertebra, between T7 above and T9 below. The eighth pair of ribs attaches here.",
+   "text": "The eighth thoracic vertebra, between T7 above and T9 below. The eighth pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "ninth thoracic vertebra (t9)": {
-   "text": "The ninth thoracic vertebra, between T8 above and T10 below. The ninth pair of ribs attaches here.",
+   "text": "The ninth thoracic vertebra, between T8 above and T10 below. The ninth pair of ribs attaches here and to the vertebra above.",
    "sources": [
-    "7-3"
+    "7-3",
+    "7-4"
    ]
   },
   "tenth thoracic vertebra (t10)": {
@@ -6495,7 +6508,7 @@
    ]
   },
   "anterior inferior pancreaticoduodenal artery": {
-   "text": "Climbs the front of the head of the pancreas and joins the superior artery from above.",
+   "text": "Climbs the front of the head of the pancreas to meet the superior artery coming down from above.",
    "sources": [
     "20-5",
     "P29083567",
@@ -6504,7 +6517,7 @@
    ]
   },
   "posterior inferior pancreaticoduodenal artery": {
-   "text": "Climbs the back of the head of the pancreas and joins the superior artery from above.",
+   "text": "Climbs the back of the head of the pancreas to meet the superior artery coming down from above.",
    "sources": [
     "20-5",
     "P29083567",
@@ -7710,7 +7723,7 @@
    "more": [
     [
      "What it does",
-     "The gel-like center spreads the load, while the ring of crossed fibers holds it in and limits movement. Together the discs make up about a quarter to a third of the length of the spine."
+     "The gel-like center spreads the load, while the ring of crossed fibers holds it in and limits movement. Together the discs make up about a quarter of the length of the spine."
     ],
     [
      "Good to know",
@@ -8295,7 +8308,7 @@
    "more": [
     [
      "What it does",
-     "They start at the bone you sit on and cross both the hip and the knee. They drive the leg back when you run and slow the lower leg before the foot lands."
+     "Most start at the bone you sit on and cross both the hip and the knee. The short head of the biceps femoris starts on the thigh bone and crosses only the knee. They drive the leg back when you run and slow the lower leg before the foot lands."
     ],
     [
      "Good to know",
@@ -8338,7 +8351,7 @@
    ]
   },
   "lower leg muscles/front of the leg": {
-   "text": "One of the muscles at the front of the lower leg. They lift the foot, and most also straighten the toes.",
+   "text": "One of the muscles at the front of the lower leg. They lift the foot, and two of them also straighten the toes.",
    "sources": [
     "P30969547",
     "11-6",
@@ -9724,6 +9737,22 @@
   "P28613496": {
    "title": "Peripheral Arterial Disease, StatPearls",
    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430745/"
+  },
+  "P30969509": {
+   "title": "Talus Fracture, StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539687/"
+  },
+  "P29939669": {
+   "title": "Clavicle Fracture, StatPearls",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK507892/"
+  },
+  "PMC4583587": {
+   "title": "Surgical anatomy of the internal thoracic arteries, Annals of Translational Medicine",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4583587/"
+  },
+  "PM28843549": {
+   "title": "Defining Talar Head and Neck Pathology, Journal of Foot and Ankle Surgery",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28843549/"
   }
  }
 }
