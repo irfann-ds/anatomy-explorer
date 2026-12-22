@@ -34,4 +34,4 @@ All five model files were afterwards compressed with `tools/pack.py`, and `skele
 
 ## Descriptions
 
-The texts in `content.json` were written for this site, mainly from OpenStax *Anatomy and Physiology 2e* ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), free at [openstax.org](https://openstax.org/details/books/anatomy-and-physiology-2e)), StatPearls and US National Institutes of Health pages. No anatomy expert has reviewed them yet. Sources are listed with each part on the site.
+The texts in `content.json` were written for this site, mainly from OpenStax *Anatomy and Physiology 2e* ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), free at [openstax.org](https://openstax.org/details/books/anatomy-and-physiology-2e)), StatPearls and US National Institutes of Health pages. Sources are listed with each part on the site.
