@@ -66,3 +66,7 @@ This wouldn't exist without people who share their work openly:
 - **Facts:** mainly [OpenStax Anatomy and Physiology 2e](https://openstax.org/details/books/anatomy-and-physiology-2e), StatPearls and the US National Institutes of Health.
 
 If you reuse the models, please keep these credits. The full details are in [models/ATTRIBUTION.md](models/ATTRIBUTION.md).
+
+## License
+
+The code is under the [MIT License](LICENSE), so feel free to use it in your own projects. That covers the code only, not the explanations in `content.json`. The 3D models and the picture above keep the licenses listed under credits, and Three.js and meshoptimizer keep their own MIT licenses.
