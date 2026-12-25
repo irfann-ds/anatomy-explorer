@@ -47,8 +47,6 @@ Two things took some work:
 - **Making it load quickly.** All five models together come to about 5.5 MB. The scripts simplify the shapes and compress what's left.
 - **Making the vessels fit.** Most of the blood vessels and all the nerves come from a different version of the body, with different proportions. I had to line up the parts both versions share and move the rest to match.
 
-I built it with help from [Claude Code](https://claude.com/claude-code), which is why GitHub may show Claude in the contributors list.
-
 ## Good to know before you rely on it
 
 - The body is male only, and a few things are missing, such as the spinal cord, the thyroid and the mouth.
